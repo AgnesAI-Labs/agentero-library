@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agentero-library",
+  "version": "0.3.0",
+  "canonicalId": "npm:agentero-dsh-library@0.3.0",
+  "originRepo": "poco-ai/agentero-dsh-plugin",
+  "sourceDigest": "sha256:495a1af1945cb512cae738851f176da465c84ce186aa74de4c729276a80f9428",
+  "candidateDigest": "sha256:c2f18d1e2c008c68bef952bd2b8ab441ea08357cf410427455abad8f2ad32a27",
+  "updatedAt": "2026-12-21T18:00:57.763Z"
+}

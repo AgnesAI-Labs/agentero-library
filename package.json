@@ -1,0 +1,39 @@
+{
+  "name": "agentero-library",
+  "version": "0.3.0",
+  "description": "Agentero papers library for AGH: one bundled skill that drives the Agentero library API (papers, folders, tags, trash, export, graph, translation) with explicit workspace headers.",
+  "keywords": [
+    "agh-plugin",
+    "agentero",
+    "library",
+    "papers",
+    "bibliography",
+    "skill"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agentero-library/main",
+        "inject": [
+          "skills"
+        ]
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}
